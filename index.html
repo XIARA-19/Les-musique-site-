@@ -36,7 +36,6 @@ footer{padding:35px 0;color:#888;font-size:.85rem;display:flex;justify-content:s
 <section id="musique">
 <div class="section-head"><div><div class="eyebrow">À écouter</div><h2>La musique</h2></div><p class="sub">Découvre l'instrumentale de mon premier morceau.</p></div>
 <div class="player"><img src="cover.png" alt=""><div><h3>Le Miroir — Instrumentale</h3><p>Démo / version de travail</p><audio controls preload="metadata"><source src="instrumentale.mp3" type="audio/mpeg">Ton navigateur ne prend pas en charge la lecture audio.</audio></div></div>
-<p class="note">La piste est intégrée au site. Tu pourras remplacer ce fichier par la version finale quand elle sera prête.</p>
 </section>
 <section id="paroles">
 <div class="section-head"><div><div class="eyebrow">Les mots</div><h2>Les paroles</h2></div><p class="sub">« Je l'aime » — une phrase simple qui revient comme un refrain.</p></div>
@@ -60,7 +59,6 @@ footer{padding:35px 0;color:#888;font-size:.85rem;display:flex;justify-content:s
 </div>
 </section>
 <section id="contact">
-<div class="section-head"><div><div class="eyebrow">Rester en contact</div><h2>Un message ?</h2></div><p class="sub">Tu peux ajouter ici tes réseaux et ton adresse de contact publique.</p></div>
 <div class="card"><form id="messageForm"><input id="name" placeholder="Ton pseudo" maxlength="60" required><textarea id="message" placeholder="Ton message…" maxlength="1000" required></textarea><button class="btn" type="submit">Préparer le message ↗</button><p class="formhint">Ce formulaire ouvre ton application e-mail : il n'envoie ni ne stocke rien sur ce site. Remplace l'adresse dans le code par ton adresse publique.</p></form></div>
 </section>
 </div>
@@ -70,7 +68,7 @@ footer{padding:35px 0;color:#888;font-size:.85rem;display:flex;justify-content:s
 document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('messageForm').addEventListener('submit',function(e){
  e.preventDefault();
- const email='ton-adresse@example.com';
+ const email='lacknergiuliano2013@gmail.comcom';
  const subject=encodeURIComponent('Message depuis le site Le Miroir');
  const body=encodeURIComponent('Pseudo : '+document.getElementById('name').value+'\\n\\n'+document.getElementById('message').value);
  window.location.href='mailto:'+email+'?subject='+subject+'&body='+body;
