@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="Le Miroir — musique, paroles et univers artistique.">
+<title>LE MIROIR — Univers musical</title>
+<style>
+:root{--bg:#080808;--panel:#121212;--yellow:#f6d20b;--muted:#a5a5a5;--line:#292929}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f4f4f0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080808df;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:950;letter-spacing:.16em}.brand span{color:var(--yellow)}.links{display:flex;gap:22px;color:#c8c8c8;font-size:.92rem}.links a:hover{color:var(--yellow)}
+.hero{min-height:610px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px;padding:70px 0}
+.eyebrow{color:var(--yellow);letter-spacing:.24em;text-transform:uppercase;font-size:.75rem;font-weight:800}.hero h1{font-size:clamp(3.6rem,9vw,7.5rem);line-height:.88;letter-spacing:-.07em;margin:20px 0}.hero h1 span{color:var(--yellow)}.hero p{color:#b9b9b9;max-width:480px;font-size:1.08rem}.cover{width:100%;max-width:470px;justify-self:end;border:1px solid #333;box-shadow:0 25px 90px #000;border-radius:4px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--yellow);color:#111;padding:13px 20px;border-radius:3px;font-weight:850;margin-top:18px}.btn:hover{filter:brightness(1.1)}
+section{padding:76px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.section-head h2{font-size:clamp(2rem,5vw,3.2rem);line-height:1;margin:8px 0;letter-spacing:-.05em}.sub{color:var(--muted);max-width:470px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:5px}.card h3{margin:0 0 12px;color:var(--yellow);font-size:1rem;letter-spacing:.08em;text-transform:uppercase}.lyrics p{margin:0 0 10px;color:#ddd}.lyrics .chorus{font-weight:800;color:#fff;font-size:1.12rem}.lyrics .bridge{color:#c6c6c6;font-style:italic}
+.player{background:linear-gradient(135deg,#171717,#0d0d0d);border:1px solid #353535;padding:25px;border-radius:5px;display:grid;grid-template-columns:100px 1fr;gap:22px;align-items:center}.player img{width:100px;height:100px;object-fit:cover}.player h3{margin:0 0 4px}.player p{margin:0 0 12px;color:var(--muted);font-size:.9rem}audio{width:100%;accent-color:var(--yellow)}
+.note{color:#8f8f8f;font-size:.85rem;margin-top:12px}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.post{min-height:170px}.post .date{font-size:.75rem;color:var(--yellow);letter-spacing:.1em}.post h3{color:#fff;text-transform:none;letter-spacing:0;font-size:1.15rem;margin:10px 0}.post p{color:#aaa;font-size:.92rem}
+form{display:grid;gap:13px}input,textarea{width:100%;background:#090909;color:white;border:1px solid #383838;border-radius:3px;padding:13px;font:inherit}textarea{min-height:130px;resize:vertical}input:focus,textarea:focus{outline:1px solid var(--yellow);border-color:var(--yellow)}button{border:0;cursor:pointer;font:inherit}.formhint{color:#999;font-size:.83rem}
+footer{padding:35px 0;color:#888;font-size:.85rem;display:flex;justify-content:space-between;gap:20px}
+@media(max-width:760px){.links{gap:12px;font-size:.8rem}.hero{grid-template-columns:1fr;gap:35px;padding:55px 0}.cover{justify-self:start;max-width:100%}.grid,.posts{grid-template-columns:1fr}.player{grid-template-columns:75px 1fr}.player img{width:75px;height:75px}.section-head{display:block}footer{display:block}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#accueil">LE <span>MIROIR</span></a><div class="links"><a href="#musique">Musique</a><a href="#paroles">Paroles</a><a href="#actus">Actus</a><a href="#contact">Contact</a></div></nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero" id="accueil" style="border:0">
+<div><div class="eyebrow">Un univers • Une première chanson</div><h1>LE<br><span>MIROIR</span></h1><p>Une chanson autour de l'amour, des doutes et de la peur du regard des autres. Bienvenue dans mon univers musical.</p><a class="btn" href="#musique">Écouter le morceau <span>↘</span></a></div>
+<img class="cover" src="cover.png" alt="Pochette du morceau Le Miroir">
+</section>
+<section id="musique">
+<div class="section-head"><div><div class="eyebrow">À écouter</div><h2>La musique</h2></div><p class="sub">Découvre l'instrumentale de mon premier morceau.</p></div>
+<div class="player"><img src="cover.png" alt=""><div><h3>Le Miroir — Instrumentale</h3><p>Démo / version de travail</p><audio controls preload="metadata"><source src="instrumentale.mp3" type="audio/mpeg">Ton navigateur ne prend pas en charge la lecture audio.</audio></div></div>
+<p class="note">La piste est intégrée au site. Tu pourras remplacer ce fichier par la version finale quand elle sera prête.</p>
+</section>
+<section id="paroles">
+<div class="section-head"><div><div class="eyebrow">Les mots</div><h2>Les paroles</h2></div><p class="sub">« Je l'aime » — une phrase simple qui revient comme un refrain.</p></div>
+<div class="grid lyrics">
+<article class="card"><h3>Couplet 1</h3><p>Je l'aime comme un fou, je ne sais pas, ce n'est pas possible</p></article>
+<article class="card"><h3>Refrain</h3><p class="chorus">Je l'aime, mon homme</p></article>
+<article class="card"><h3>Couplet 2</h3><p>Mais je ne sais pas, que vont dire mes parents ?</p></article>
+<article class="card"><h3>Refrain</h3><p class="chorus">Je l'aime</p></article>
+<article class="card"><h3>Couplet 3</h3><p>J'ai peur, je ne sais pas, de ce qu'ils vont penser…</p></article>
+<article class="card"><h3>Refrain</h3><p class="chorus">Je l'aime</p></article>
+<article class="card"><h3>Pont — voix calme</h3><p class="bridge">De toute façon, quand je me regarde dans le miroir, je ne sais pas, je me trouve moche</p></article>
+<article class="card"><h3>Refrain final — x2</h3><p class="chorus">Je l'aime</p></article>
+</div>
+</section>
+<section id="actus">
+<div class="section-head"><div><div class="eyebrow">Dans les coulisses</div><h2>Actualités</h2></div><p class="sub">Les prochaines étapes de la création seront publiées ici.</p></div>
+<div class="posts">
+<article class="card post"><div class="date">PREMIÈRE DÉMO</div><h3>Le début de l'aventure</h3><p>Première chanson, premières paroles et recherche de mon propre son.</p></article>
+<article class="card post"><div class="date">À VENIR</div><h3>La version finale</h3><p>La voix, le mix et les derniers détails du morceau sont encore à construire.</p></article>
+<article class="card post"><div class="date">À VENIR</div><h3>Les prochains morceaux</h3><p>Un espace pour annoncer les prochaines créations et partager leur évolution.</p></article>
+</div>
+</section>
+<section id="contact">
+<div class="section-head"><div><div class="eyebrow">Rester en contact</div><h2>Un message ?</h2></div><p class="sub">Tu peux ajouter ici tes réseaux et ton adresse de contact publique.</p></div>
+<div class="card"><form id="messageForm"><input id="name" placeholder="Ton pseudo" maxlength="60" required><textarea id="message" placeholder="Ton message…" maxlength="1000" required></textarea><button class="btn" type="submit">Préparer le message ↗</button><p class="formhint">Ce formulaire ouvre ton application e-mail : il n'envoie ni ne stocke rien sur ce site. Remplace l'adresse dans le code par ton adresse publique.</p></form></div>
+</section>
+</div>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> — LE MIROIR</span><span>Créé avec passion.</span></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('messageForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const email='ton-adresse@example.com';
+ const subject=encodeURIComponent('Message depuis le site Le Miroir');
+ const body=encodeURIComponent('Pseudo : '+document.getElementById('name').value+'\\n\\n'+document.getElementById('message').value);
+ window.location.href='mailto:'+email+'?subject='+subject+'&body='+body;
+});
+</script>
+</body></html>
