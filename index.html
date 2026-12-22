@@ -68,7 +68,7 @@ footer{padding:35px 0;color:#888;font-size:.85rem;display:flex;justify-content:s
 document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('messageForm').addEventListener('submit',function(e){
  e.preventDefault();
- const email='lacknergiuliano2013@gmail.comcom';
+ const email='lacknergiuliano2013@gmail.com';
  const subject=encodeURIComponent('Message depuis le site Le Miroir');
  const body=encodeURIComponent('Pseudo : '+document.getElementById('name').value+'\\n\\n'+document.getElementById('message').value);
  window.location.href='mailto:'+email+'?subject='+subject+'&body='+body;
